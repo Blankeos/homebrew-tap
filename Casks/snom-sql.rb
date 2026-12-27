@@ -1,6 +1,6 @@
 cask "snom-sql" do
-  version "0.1.0"
-  sha256 "ad65ba7994bab8de1825ff920698ccbe127a3e6e75c619681358823b4355b891"
+  version "0.2.0"
+  sha256 "4be70d89b2616c0286d173897ef856bcfddae952a76ef16e5775c4bc367a0a42"
 
   url "https://github.com/Blankeos/snom-sql/releases/download/v#{version}/snom-sql-aarch64-apple-darwin.zip"
   name "snom-sql"
