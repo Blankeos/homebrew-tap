@@ -1,10 +1,10 @@
 cask "snom-sql" do
-  version "0.2.0"
-  sha256 "4be70d89b2616c0286d173897ef856bcfddae952a76ef16e5775c4bc367a0a42"
+  version "0.3.0"
+  sha256 "95635ecb3e2418a30c3bda79d718037a878729eeec8af5488825bfcaa948dd7d"
 
   url "https://github.com/Blankeos/snom-sql/releases/download/v#{version}/snom-sql-aarch64-apple-darwin.zip"
   name "snom-sql"
-  desc "Small, keyboard-first client for 23 databases"
+  desc "Small, keyboard-first client for 24 databases"
   homepage "https://github.com/Blankeos/snom-sql"
 
   livecheck do
